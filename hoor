@@ -1,5 +1,5 @@
 {
-  "remarks": "H O O R - 1 - FIX 98 🟢 ",
+  "remarks": "H O O R - 1 - FIX 100 🟢 ",
   "version": {
     "min": "26.2.6"
   },
@@ -69,7 +69,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "159.255.32.80",
+            "address": "155.103.71.111",
             "port": 443,
             "users": [
               {
@@ -155,7 +155,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.156.26.4",
+            "address": "77.83.245.48",
             "port": 443,
             "users": [
               {
@@ -198,7 +198,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.156.26.20",
+            "address": "178.157.15.73",
             "port": 443,
             "users": [
               {
@@ -284,7 +284,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "188.253.25.212",
+            "address": "209.131.70.51",
             "port": 443,
             "users": [
               {
@@ -327,7 +327,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "194.154.29.245",
+            "address": "179.237.108.163",
             "port": 443,
             "users": [
               {
