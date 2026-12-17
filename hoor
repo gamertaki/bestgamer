@@ -1,5 +1,5 @@
 {
-  "remarks": "H O O R - 1 - FIX 106 🟢 ",
+  "remarks": "H O O R - 1 - FIX 109 🟢 ",
   "version": {
     "min": "26.2.6"
   },
@@ -69,7 +69,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "199.68.196.203",
+            "address": "185.237.225.95",
             "port": 443,
             "users": [
               {
@@ -112,7 +112,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "2606:4700::7a:ea6d:81f5:e605",
+            "address": "2606:4700:0:e6ee:56c9:b2ce:edfd:2418",
             "port": 443,
             "users": [
               {
@@ -155,7 +155,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.59.124.39",
+            "address": "83.219.97.75",
             "port": 443,
             "users": [
               {
@@ -198,7 +198,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "91.245.225.69",
+            "address": "[2606:4700:d1::b35f:4ca0:b180:7832]",
             "port": 443,
             "users": [
               {
@@ -241,7 +241,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "[2606:4700:d1::c783:a3f4:88af:5b0c]",
+            "address": "91.245.225.69",
             "port": 443,
             "users": [
               {
@@ -284,7 +284,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.59.124.103",
+            "address": "2606:4700::7a:ea6d:81f5:e605",
             "port": 443,
             "users": [
               {
@@ -370,7 +370,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "2606:4700:0:e6ee:56c9:b2ce:edfd:2418",
+            "address": "[2606:4700:d1::c783:a3f4:88af:5b0c]",
             "port": 443,
             "users": [
               {
