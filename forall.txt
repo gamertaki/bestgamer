@@ -1,5 +1,5 @@
 {
-  "remarks": "F O R - A L L - 1 - FIX 98 🟢 ",
+  "remarks": "F O R - A L L - 1 - FIX 99 🟢 ",
   "version": {
     "min": "26.2.6"
   },
@@ -241,7 +241,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "185.195.69.72",
+            "address": "165.215.250.18",
             "port": 443,
             "users": [
               {
@@ -327,7 +327,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "45.155.121.84",
+            "address": "165.215.250.3",
             "port": 443,
             "users": [
               {
