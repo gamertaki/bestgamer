@@ -1,5 +1,5 @@
 {
-  "remarks": "H O O R - 1 - FIX 113 🟢 ",
+  "remarks": "H O O R - 1 - FIX 124 🟢",
   "version": {
     "min": "26.2.6"
   },
@@ -7,11 +7,11 @@
     "loglevel": "warning"
   },
   "dns": {
-    "": [
+    "servers": [
       {
-        "": [
-          "",
-          ""
+        "address": "fakedns",
+        "domains": [
+          "full:www.speedtest.net"
         ],
         "skipFallback": false
       },
@@ -22,7 +22,6 @@
       {
         "address": "8.8.8.8",
         "domains": [
-          "full:www.buydomains.com",
           "full:www.buydomains.com"
         ],
         "skipFallback": true
@@ -89,11 +88,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "28zappefu09s.drfwnfweel1.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -132,11 +130,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "f3z1buerubds.hooora200e.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -175,12 +172,12 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "15z612etul8s.gfegefs222.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": "Crypto.cloudflare.com+udp://77.88.8.8"
+          ]
         },
+        "echConfigList": "Crypto.cloudflare.com+udp://77.88.8.8",
         "sockopt": {
           "domainStrategy": "UseIP",
           "happyEyeballs": {
@@ -198,7 +195,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "[2606:4700:d1::b35f:4ca0:b180:7832]",
+            "address": "2606:4700:d1::b35f:4ca0:b180:7832",
             "port": 443,
             "users": [
               {
@@ -218,11 +215,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "lgzjx7ebuios.hoor25425.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -261,11 +257,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "smze2de1uk9s.hooera7542.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -304,11 +299,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "4hz8usexuaus.testhood580.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -347,11 +341,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "a6zvu8ehufzs.tintingamef.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -370,7 +363,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "[2606:4700:d1::c783:a3f4:88af:5b0c]",
+            "address": "2606:4700:d1::c783:a3f4:88af:5b0c",
             "port": 443,
             "users": [
               {
@@ -390,11 +383,10 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "opz1njerudes.maddewv.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ],
-          "echConfigList": ""
+          ]
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -455,20 +447,6 @@
         "type": "field"
       },
       {
-        "inboundTag": [
-          "remote-dns"
-        ],
-        "balancerTag": "all-proxies",
-        "type": "field"
-      },
-      {
-        "inboundTag": [
-          "dns"
-        ],
-        "outboundTag": "direct",
-        "type": "field"
-      },
-      {
         "domain": [
           "geosite:private"
         ],
@@ -483,12 +461,7 @@
         "type": "field"
       },
       {
-        "network": "udp",
-        "outboundTag": "block",
-        "type": "field"
-      },
-      {
-        "network": "tcp",
+        "network": "tcp,udp",
         "balancerTag": "all-proxies",
         "type": "field"
       }
@@ -497,21 +470,24 @@
       {
         "tag": "all-proxies",
         "selector": [
-          "proxy"
+          "proxy-"
         ],
+        "fallbackTag": "proxy-1",
         "strategy": {
-          "type": "leastPing"
-        },
-        "fallbackTag": "proxy-2"
+          "type": "leastLoad",
+          "settings": {
+            "expected": 8
+          }
+        }
       }
     ]
   },
   "observatory": {
     "subjectSelector": [
-      "proxy"
+      "proxy-"
     ],
     "probeUrl": "https://www.gstatic.com/generate_204",
-    "probeInterval": "30s",
+    "probeInterval": "10s",
     "enableConcurrency": true
   },
   "policy": {
