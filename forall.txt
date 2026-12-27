@@ -1,5 +1,5 @@
 {
-  "remarks": "F O R - A L L - 1 - FIX 99 🟢 ",
+  "remarks": "F O R - A L L - 1 - FIX 100 🟢",
   "version": {
     "min": "26.2.6"
   },
@@ -89,7 +89,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "7nzblteyufys.wrfwsf9w4869fewf.workers.Dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -132,7 +132,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "9pzn8be4ubis.takin1090gamess.workers.Dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -175,7 +175,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "lczm25e3u17s.taki2056wsbv.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -218,7 +218,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "rhz224e8u5cs.take33054eweert.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -261,7 +261,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "wfz88eerub8s.gamegamwork.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -304,7 +304,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "i8zyo9eru5ws.drfwnfweel1.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -347,7 +347,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "8lzsucekugqs.game4090takinre.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -390,7 +390,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "u6z7theyuf5s.tak100gamewwge.workers.dev",
-          "fingerprint": "chrome",
+          "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
           ],
@@ -511,7 +511,7 @@
       "proxy"
     ],
     "probeUrl": "https://www.gstatic.com/generate_204",
-    "probeInterval": "30s",
+    "probeInterval": "10s",
     "enableConcurrency": true
   },
   "policy": {
