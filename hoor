@@ -1,5 +1,5 @@
 {
-  "remarks": "H O O R - 1 - FIX 124 🟢",
+  "remarks": "H O O R - 1 - FIX 126 🟢 ",
   "version": {
     "min": "26.2.6"
   },
@@ -7,11 +7,11 @@
     "loglevel": "warning"
   },
   "dns": {
-    "servers": [
+    "": [
       {
-        "address": "fakedns",
-        "domains": [
-          "full:www.speedtest.net"
+        "": [
+          "",
+          ""
         ],
         "skipFallback": false
       },
@@ -22,6 +22,7 @@
       {
         "address": "8.8.8.8",
         "domains": [
+          "full:www.buydomains.com",
           "full:www.buydomains.com"
         ],
         "skipFallback": true
@@ -91,7 +92,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -133,7 +135,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -175,9 +178,9 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": "Crypto.cloudflare.com+udp://77.88.8.8"
         },
-        "echConfigList": "Crypto.cloudflare.com+udp://77.88.8.8",
         "sockopt": {
           "domainStrategy": "UseIP",
           "happyEyeballs": {
@@ -195,7 +198,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "2606:4700:d1::b35f:4ca0:b180:7832",
+            "address": "[2606:4700:d1::b35f:4ca0:b180:7832]",
             "port": 443,
             "users": [
               {
@@ -218,7 +221,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -260,7 +264,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -302,7 +307,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -344,7 +350,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -363,7 +370,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "2606:4700:d1::c783:a3f4:88af:5b0c",
+            "address": "[2606:4700:d1::c783:a3f4:88af:5b0c]",
             "port": 443,
             "users": [
               {
@@ -386,7 +393,8 @@
           "fingerprint": "unsafe",
           "alpn": [
             "http/1.1"
-          ]
+          ],
+          "echConfigList": ""
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -447,6 +455,20 @@
         "type": "field"
       },
       {
+        "inboundTag": [
+          "remote-dns"
+        ],
+        "balancerTag": "all-proxies",
+        "type": "field"
+      },
+      {
+        "inboundTag": [
+          "dns"
+        ],
+        "outboundTag": "direct",
+        "type": "field"
+      },
+      {
         "domain": [
           "geosite:private"
         ],
@@ -461,7 +483,12 @@
         "type": "field"
       },
       {
-        "network": "tcp,udp",
+        "network": "udp",
+        "outboundTag": "block",
+        "type": "field"
+      },
+      {
+        "network": "tcp",
         "balancerTag": "all-proxies",
         "type": "field"
       }
@@ -470,21 +497,18 @@
       {
         "tag": "all-proxies",
         "selector": [
-          "proxy-"
+          "proxy"
         ],
-        "fallbackTag": "proxy-1",
         "strategy": {
-          "type": "leastLoad",
-          "settings": {
-            "expected": 8
-          }
-        }
+          "type": "leastPing"
+        },
+        "fallbackTag": "proxy-2"
       }
     ]
   },
   "observatory": {
     "subjectSelector": [
-      "proxy-"
+      "proxy"
     ],
     "probeUrl": "https://www.gstatic.com/generate_204",
     "probeInterval": "10s",
