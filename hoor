@@ -1,5 +1,5 @@
 {
-  "remarks": "H O O R - 1 - FIX 127 🟢",
+  "remarks": "H O O R - 1 - FIX 128 🟢",
   "version": {
     "min": "26.2.6"
   },
@@ -440,7 +440,7 @@
       "proxy"
     ],
     "probeUrl": "https://www.gstatic.com/generate_204",
-    "probeInterval": "10s",
+    "probeInterval": "1s",
     "enableConcurrency": true
   },
   "policy": {
