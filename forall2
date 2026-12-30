@@ -1,5 +1,5 @@
 {
-  "remarks": "F O R - A L L - 2 - FIX 62 🔴",
+  "remarks": "F O R - A L L - 2 - FIX 65 🔴",
   "version": {
     "min": "26.2.6"
   },
@@ -15,7 +15,6 @@
       {
         "address": "Crypto.cloudflare.com+udp://77.88.8.8",
         "domains": [
-          "full:www.buydomains.com",
           "full:www.buydomains.com"
         ],
         "skipFallback": true
@@ -59,18 +58,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "104.21.43.19",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-a24be4e0a097",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "104.21.43.19",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-a24be4e0a097",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -81,10 +72,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "7nzblteyufys.wrfwsf9w4869fewf.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -113,18 +101,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "162.159.159.66",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-971015ec0d5a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "162.159.159.66",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-971015ec0d5a",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -135,10 +115,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "9pzn8be4ubis.takin1090gamess.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -167,18 +144,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "88.216.67.54",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-bdb382f7e8bd",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "88.216.67.54",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-bdb382f7e8bd",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -189,10 +158,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "lczm25e3u17s.taki2056wsbv.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -221,18 +187,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "185.193.30.0",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-77c70407e13c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "185.193.30.0",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-77c70407e13c",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -243,10 +201,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "rhz224e8u5cs.take33054eweert.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -275,18 +230,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "104.17.238.195",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-727f2bb5313c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "104.17.238.195",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-727f2bb5313c",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -297,10 +244,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "wfz88eerub8s.gamegamwork.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -329,18 +273,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "172.67.171.145",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-ace78a32a9d7",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "172.67.171.145",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-ace78a32a9d7",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -351,10 +287,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "i8zyo9eru5ws.drfwnfweel1.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -383,18 +316,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "141.101.121.2",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-ee018014ed16",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "141.101.121.2",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-ee018014ed16",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -405,10 +330,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "8lzsucekugqs.game4090takinre.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -437,18 +359,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "188.114.96.45",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-d8c141c9f409",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "188.114.96.45",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-d8c141c9f409",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -459,10 +373,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "u6z7theyuf5s.tak100gamewwge.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -491,18 +402,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "104.21.43.120",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-a24be4e0a097",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "104.21.43.120",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-a24be4e0a097",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -513,10 +416,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "7nzblteyufys.wrfwsf9w4869fewf.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -545,18 +445,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "88.216.67.54",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-971015ec0d5a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "88.216.67.54",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-971015ec0d5a",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -567,10 +459,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "9pzn8be4ubis.takin1090gamess.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -599,18 +488,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "2606:4700::7a:ea6d:81f5:e601",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-bdb382f7e8bd",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "2606:4700::7a:ea6d:81f5:e601",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-bdb382f7e8bd",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -621,10 +502,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "lczm25e3u17s.taki2056wsbv.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -653,18 +531,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "[2606:4700:d1::c783:a3f4:88af:5b0c]",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-77c70407e13c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "2606:4700:d1::c783:a3f4:88af:5b0c",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-77c70407e13c",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -675,10 +545,7 @@
         "security": "tls",
         "tlsSettings": {
           "serverName": "rhz224e8u5cs.take33054eweert.workers.dev",
-          "fingerprint": "chrome",
-          "": [
-            ""
-          ]
+          "fingerprint": "chrome"
         },
         "sockopt": {
           "domainStrategy": "UseIP",
@@ -807,7 +674,7 @@
       "proxy"
     ],
     "probeUrl": "https://www.gstatic.com/generate_204",
-    "probeInterval": "20s",
+    "probeInterval": "10s",
     "enableConcurrency": true
   },
   "policy": {
