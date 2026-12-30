@@ -1,5 +1,5 @@
 {
-  "remarks": "F O R - A L L - 1 - FIX 100 🟢",
+  "remarks": "F O R - A L L - 1 - FIX 101 🟢",
   "version": {
     "min": "26.2.6"
   },
@@ -7,14 +7,8 @@
     "loglevel": "warning"
   },
   "dns": {
-    "": [
-      {
-        "": [
-          "",
-          ""
-        ],
-        "skipFallback": false
-      },
+    "servers": [
+      "localhost",
       {
         "address": "https://8.8.8.8/dns-query",
         "tag": "remote-dns"
@@ -22,7 +16,6 @@
       {
         "address": "8.8.8.8",
         "domains": [
-          "full:www.buydomains.com",
           "full:www.buydomains.com"
         ],
         "skipFallback": true
@@ -67,18 +60,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "194.156.26.11",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-a24be4e0a097",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "194.156.26.11",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-a24be4e0a097",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -110,18 +95,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "2606:4700:0:e6ee:56c9:b2ce:edfd:2418",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-971015ec0d5a",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "2606:4700:0:e6ee:56c9:b2ce:edfd:2418",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-971015ec0d5a",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -153,18 +130,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "194.156.26.13",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-bdb382f7e8bd",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "194.156.26.13",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-bdb382f7e8bd",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -196,18 +165,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "[2606:4700:d1::b35f:4ca0:b180:7832]",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-77c70407e13c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "2606:4700:d1::b35f:4ca0:b180:7832",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-77c70407e13c",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -239,18 +200,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "165.215.250.18",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-727f2bb5313c",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "165.215.250.18",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-727f2bb5313c",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -282,18 +235,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "2606:4700::7a:ea6d:81f5:e605",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-ace78a32a9d7",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "2606:4700::7a:ea6d:81f5:e605",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-ace78a32a9d7",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -325,18 +270,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "165.215.250.3",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-ee018014ed16",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "165.215.250.3",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-ee018014ed16",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
@@ -368,18 +305,10 @@
     {
       "protocol": "vless",
       "settings": {
-        "vnext": [
-          {
-            "address": "[2606:4700:d1::c783:a3f4:88af:5b0c]",
-            "port": 443,
-            "users": [
-              {
-                "id": "50414e45-4c5f-5a45-5553-d8c141c9f409",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
+        "address": "2606:4700:d1::c783:a3f4:88af:5b0c",
+        "port": 443,
+        "id": "50414e45-4c5f-5a45-5553-d8c141c9f409",
+        "encryption": "none"
       },
       "streamSettings": {
         "network": "ws",
